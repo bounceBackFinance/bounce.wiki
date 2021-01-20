@@ -1,12 +1,10 @@
 
 
-**火币情报所-区块链资讯宝典技术支持**
-
-公司：ELITE GREEN TECHNOLOGIES LIMITED
+**应用程序技术支持**
 
 联系电话：+8615004547218
 
-联系邮箱：cosoopbsev@hotmail.com
+联系邮箱：ftcrtgbwbaeorcw@hotmail.com
 
 **用户注册及使用APP隐私协议**
 
